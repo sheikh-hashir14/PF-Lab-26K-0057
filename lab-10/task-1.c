@@ -25,7 +25,7 @@ int main(){
     printLastDigit(r_num);
     printf("\n");
 
-    printf("Even-digit Checksum: %d\n", evenSum(r_num));
+    printf("Even-digit Checksum: %d\n    ", evenSum(r_num));
 
     return 0;
 }
