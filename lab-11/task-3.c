@@ -10,7 +10,7 @@ static void print_array(const char *label, const int *a, int n){
     printf("\n");
 }
 
-int main(void){
+int main(){
     int *m = malloc(SIZE * sizeof *m);
     if(m == NULL){
         fprintf(stderr, "Error: malloc failed\n");
